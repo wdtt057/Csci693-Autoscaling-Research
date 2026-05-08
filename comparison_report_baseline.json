@@ -1,0 +1,63 @@
+{
+  "prompt_modes_run": [
+    "baseline",
+    "cluster_aware"
+  ],
+  "comparison": {
+    "metric": [
+      "total_actions",
+      "unnecessary_scaleups",
+      "unnecessary_pct",
+      "oscillation_rate_per_hr",
+      "avg_scheduling_delay_min",
+      "under_provisioning_pct"
+    ],
+    "rule_based": [
+      13,
+      1,
+      7.69,
+      0.0094,
+      1.667,
+      null
+    ],
+    "ml_rf": [
+      134,
+      1,
+      0.75,
+      0.24,
+      null,
+      null
+    ],
+    "llm_baseline": [
+      82,
+      0,
+      0.0,
+      0.0686,
+      10.275,
+      22.29
+    ],
+    "llm_cluster_aware": [
+      130,
+      0,
+      0.0,
+      0.24,
+      14.908,
+      0.29
+    ]
+  },
+  "hypothesis_check": {
+    "H1_unnecessary_vs_rule": "-100.0%",
+    "H2_oscillation_vs_rule": "+629.8%",
+    "H2_oscillation_vs_ml": "-71.4%",
+    "H3_delay_vs_rule": "+516.4%",
+    "H1_target": ">=15% reduction in unnecessary scale-ups vs rule-based",
+    "H2_target": ">=20% reduction in oscillation vs both baselines",
+    "H3_target": "<=5% increase in scheduling delay vs rule-based"
+  },
+  "prompt_ablation": {
+    "unnecessary_pct_delta": "N/A",
+    "oscillation_rate_delta": "-71.4%",
+    "under_provisioning_pct_delta": "+7586.2%",
+    "accuracy_delta": "-30.9%"
+  }
+}

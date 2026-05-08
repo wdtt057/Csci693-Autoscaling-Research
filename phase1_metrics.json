@@ -1,0 +1,13 @@
+{
+  "controller": "rule_based",
+  "total_windows": 2327,
+  "total_actions": 13,
+  "scale_up_count": 2,
+  "scale_down_count": 11,
+  "unnecessary_scaleups": 1,
+  "unnecessary_pct": 7.69,
+  "oscillation_count": 2,
+  "oscillation_rate_per_hr": 0.0094,
+  "avg_scheduling_delay_min": 1.667,
+  "avg_over_prov_ratio": 0.6892
+}

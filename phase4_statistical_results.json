@@ -1,0 +1,136 @@
+{
+  "config": {
+    "alpha": 0.05,
+    "n_comparisons": 6,
+    "alpha_corrected": 0.008333333333333333,
+    "test": "Mann-Whitney U (one-sided)",
+    "effect_size": "Cohen's d"
+  },
+  "test_results": [
+    {
+      "test_name": "H1a: LLM_baseline vs Rule-Based (unnecessary)",
+      "hypothesis": "H1: LLM baseline reduces unnecessary scale-ups vs rule-based",
+      "group_a": "llm_baseline",
+      "group_b": "rule_based",
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "mann_whitney_u": 61250.0,
+      "p_value": 1.0,
+      "p_value_corrected": 6.0,
+      "alpha_corrected": 0.008333333333333333,
+      "significant": 0,
+      "cohens_d": 0.0,
+      "effect_size": "negligible",
+      "direction_tested": "less"
+    },
+    {
+      "test_name": "H1b: LLM_cluster_aware vs Rule-Based (unnecessary)",
+      "hypothesis": "H1: LLM cluster-aware reduces unnecessary scale-ups vs rule-based",
+      "group_a": "llm_cluster_aware",
+      "group_b": "rule_based",
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "mann_whitney_u": 61250.0,
+      "p_value": 1.0,
+      "p_value_corrected": 6.0,
+      "alpha_corrected": 0.008333333333333333,
+      "significant": 0,
+      "cohens_d": 0.0,
+      "effect_size": "negligible",
+      "direction_tested": "less"
+    },
+    {
+      "test_name": "H2a: LLM_baseline vs Rule-Based (oscillation)",
+      "hypothesis": "H2: LLM baseline reduces oscillation vs rule-based",
+      "group_a": "llm_baseline",
+      "group_b": "rule_based",
+      "mean_a": 0.0057,
+      "mean_b": 0.0,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "mann_whitney_u": 61600.0,
+      "p_value": 0.921795,
+      "p_value_corrected": 5.530769,
+      "alpha_corrected": 0.008333333333333333,
+      "significant": 0,
+      "cohens_d": 0.1071,
+      "effect_size": "negligible",
+      "direction_tested": "less"
+    },
+    {
+      "test_name": "H2b: LLM_cluster_aware vs ML_RF (oscillation)",
+      "hypothesis": "H2: LLM cluster-aware reduces oscillation vs rule-based",
+      "group_a": "llm_cluster_aware",
+      "group_b": "rule_based",
+      "mean_a": 0.02,
+      "mean_b": 0.0,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "mann_whitney_u": 62475.0,
+      "p_value": 0.996073,
+      "p_value_corrected": 5.976437,
+      "alpha_corrected": 0.008333333333333333,
+      "significant": 0,
+      "cohens_d": 0.2017,
+      "effect_size": "small",
+      "direction_tested": "less"
+    },
+    {
+      "test_name": "H3a: LLM_baseline vs Rule-Based (delay)",
+      "hypothesis": "H3: LLM baseline scheduling delay <= 5% worse than rule-based",
+      "group_a": "llm_baseline",
+      "group_b": "rule_based",
+      "mean_a": 0.9857,
+      "mean_b": 0.0,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "mann_whitney_u": 64750.0,
+      "p_value": 3e-06,
+      "p_value_corrected": 1.7e-05,
+      "alpha_corrected": 0.008333333333333333,
+      "significant": 1,
+      "cohens_d": 0.2771,
+      "effect_size": "small",
+      "direction_tested": "greater"
+    },
+    {
+      "test_name": "H3b: LLM_cluster_aware vs Rule-Based (delay)",
+      "hypothesis": "H3: LLM cluster-aware scheduling delay <= 5% worse than rule-based",
+      "group_a": "llm_cluster_aware",
+      "group_b": "rule_based",
+      "mean_a": 0.9429,
+      "mean_b": 0.0,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "mann_whitney_u": 64400.0,
+      "p_value": 9e-06,
+      "p_value_corrected": 5.3e-05,
+      "alpha_corrected": 0.008333333333333333,
+      "significant": 1,
+      "cohens_d": 0.2592,
+      "effect_size": "small",
+      "direction_tested": "greater"
+    }
+  ],
+  "verdicts": {
+    "H1_unnecessary_scaleups": {
+      "supported": 0,
+      "verdict": "NOT SUPPORTED",
+      "explanation": "Neither LLM version significantly reduces unnecessary scale-ups."
+    },
+    "H2_oscillation": {
+      "supported": 0,
+      "verdict": "NOT SUPPORTED",
+      "explanation": "Neither LLM version significantly reduces oscillation."
+    },
+    "H3_scheduling_delay": {
+      "supported": false,
+      "verdict": "NOT SUPPORTED (delay significantly worse)",
+      "explanation": "LLM significantly increases scheduling delay beyond acceptable range."
+    }
+  }
+}

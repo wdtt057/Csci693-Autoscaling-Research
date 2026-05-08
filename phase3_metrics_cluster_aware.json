@@ -1,0 +1,20 @@
+{
+  "controller": "llm_gpt4o_cluster_aware",
+  "prompt_mode": "cluster_aware",
+  "test_windows": 350,
+  "accuracy_vs_oracle": 0.9886,
+  "total_actions": 130,
+  "action_counts": {
+    "hold": 220,
+    "scale_up": 104,
+    "scale_down": 26
+  },
+  "unnecessary_scaleups": 0,
+  "unnecessary_pct": 0.0,
+  "under_provisioning_count": 1,
+  "under_provisioning_pct": 0.29,
+  "oscillation_count": 7,
+  "oscillation_rate_per_hr": 0.24,
+  "avg_scheduling_delay_min": 14.908,
+  "estimated_api_cost_usd": 0.787
+}

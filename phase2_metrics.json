@@ -1,0 +1,39 @@
+{
+  "controller": "ml_random_forest",
+  "test_windows": 350,
+  "total_actions": 134,
+  "unnecessary_scaleups": 1,
+  "unnecessary_pct": 0.75,
+  "oscillation_count": 7,
+  "oscillation_rate_per_hr": 0.24,
+  "features_used": [
+    "cluster_cpu_util",
+    "cluster_mem_util",
+    "cpu_roll_mean_3",
+    "cpu_roll_std_3",
+    "cpu_trend",
+    "cpu_roll_mean_6",
+    "mem_roll_mean_3",
+    "mem_trend",
+    "task_arrival_rate",
+    "new_tasks",
+    "total_instances",
+    "total_cpu_req",
+    "total_mem_req"
+  ],
+  "feature_importances": {
+    "total_cpu_req": 0.3445,
+    "total_mem_req": 0.2855,
+    "new_tasks": 0.1534,
+    "task_arrival_rate": 0.1333,
+    "total_instances": 0.053,
+    "cluster_cpu_util": 0.0074,
+    "cpu_roll_mean_3": 0.0053,
+    "cpu_roll_mean_6": 0.0047,
+    "cluster_mem_util": 0.0042,
+    "mem_roll_mean_3": 0.0042,
+    "cpu_trend": 0.0017,
+    "cpu_roll_std_3": 0.0015,
+    "mem_trend": 0.0014
+  }
+}

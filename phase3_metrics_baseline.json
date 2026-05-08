@@ -1,0 +1,20 @@
+{
+  "controller": "llm_gpt4o_baseline",
+  "prompt_mode": "baseline",
+  "test_windows": 350,
+  "accuracy_vs_oracle": 0.6829,
+  "total_actions": 82,
+  "action_counts": {
+    "hold": 268,
+    "scale_up": 50,
+    "scale_down": 32
+  },
+  "unnecessary_scaleups": 0,
+  "unnecessary_pct": 0.0,
+  "under_provisioning_count": 78,
+  "under_provisioning_pct": 22.29,
+  "oscillation_count": 2,
+  "oscillation_rate_per_hr": 0.0686,
+  "avg_scheduling_delay_min": 10.275,
+  "estimated_api_cost_usd": 0.787
+}

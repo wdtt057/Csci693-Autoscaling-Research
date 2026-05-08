@@ -1,0 +1,41 @@
+{
+  "comparison": {
+    "metric": [
+      "total_actions",
+      "unnecessary_scaleups",
+      "unnecessary_pct",
+      "oscillation_rate_per_hr",
+      "avg_scheduling_delay_min"
+    ],
+    "rule_based": [
+      13,
+      1,
+      7.69,
+      0.0094,
+      1.667
+    ],
+    "ml_rf": [
+      134,
+      1,
+      0.75,
+      0.24,
+      null
+    ],
+    "llm_gpt4o": [
+      69,
+      0,
+      0.0,
+      0.0686,
+      0.0
+    ]
+  },
+  "hypothesis_check": {
+    "H1_unnecessary_reduction_vs_rule": "-100.0%",
+    "H2_oscillation_reduction_vs_rule": "+629.8%",
+    "H2_oscillation_reduction_vs_ml": "-71.4%",
+    "H3_delay_change_vs_rule": "-100.0%",
+    "H1_target": ">=15% reduction in unnecessary scale-ups vs rule-based",
+    "H2_target": ">=20% reduction in oscillation rate vs both baselines",
+    "H3_target": "<=5% increase in scheduling delay vs rule-based"
+  }
+}

@@ -1,0 +1,12 @@
+.env
+data/
+*.csv
+*.pkl
+*.pdf
+*.pptx
+*.docx
+
+
+# Python cache
+__pycache__/
+*.pyc

@@ -1,0 +1,1 @@
+["cluster_cpu_util", "cluster_mem_util", "cpu_roll_mean_3", "cpu_roll_std_3", "cpu_trend", "cpu_roll_mean_6", "mem_roll_mean_3", "mem_trend", "task_arrival_rate", "new_tasks", "total_instances", "total_cpu_req", "total_mem_req"]
